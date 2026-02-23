@@ -498,6 +498,8 @@ The API specification serves as the single source of truth for all API contracts
 
 Use these credentials with the **Admin** role on the login page.
 
+**Admin-created customer accounts:** When you create a customer from the Admin → Customers tab (without a password field), that account gets a default password: **`ChangeMe123!`**. The customer can log in with their email and this password; they should change it after first login if you add a change-password flow later.
+
 ---
 
 ## Deployment (Docker)
