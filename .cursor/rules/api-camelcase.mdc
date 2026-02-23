@@ -1,0 +1,24 @@
+---
+description: Use camelCase for all API types and payloads (backend returns camelCase)
+globs: frontend/src/api/**/*.ts
+alwaysApply: false
+---
+
+# API naming: camelCase only
+
+The .NET API serializes JSON with **camelCase** (ASP.NET Core default). The frontend must match.
+
+- **Types**: All properties in API response/request types must be camelCase (e.g. `createdAt`, `updatedAt`, `validityMonths`, `requestedAt`, `deactivatedAt`, `expiresIn`).
+- **Payloads**: When sending data to the API, use camelCase property names (e.g. `validityMonths`, not `validity_months`).
+- **Do not use snake_case** for any property that comes from or goes to the API.
+
+Example:
+```ts
+// ✅ Correct
+type Pack = { id: number; name: string; validityMonths: number; createdAt: string; updatedAt: string };
+createPack(token, { name, sku, price, validityMonths });
+
+// ❌ Wrong (will not bind / will be undefined)
+type Pack = { validity_months: number; created_at: string };
+createPack(token, { validity_months: 12 });
+```

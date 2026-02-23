@@ -1,0 +1,56 @@
+# Dependencies
+node_modules/
+jspm_packages/
+bower_components/
+
+# Build outputs
+frontend/dist/
+**/bin/
+**/obj/
+**/out/
+*.dll
+*.pdb
+*.exe
+*.cache
+
+# IDE and OS
+.idea/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+.DS_Store
+Thumbs.db
+
+# Secrets and env (do not commit production secrets)
+.env
+.env.local
+.env.*.local
+*.env
+appsettings.Production.json
+appsettings.Secrets.json
+secrets.json
+**/appsettings.*.Production.json
+
+# Logs and temp
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tmp
+*.temp
+*.swp
+*~
+
+# Test and coverage
+**/TestResults/
+**/coverage/
+*.lcov
+.nyc_output/
+
+# NuGet (keep packages out of repo; restore on build)
+**/packages/
+*.nupkg
+
+# Optional: keep project-specific ignores below
