@@ -553,11 +553,6 @@ The first run may take a minute; the API restarts until the database is ready. L
 | `api`     | Build from `src/LicenseManagementSystem.Api/` | 8080  | .NET 8 Web API                |
 | `sqlserver` | mcr.microsoft.com/mssql/server:2022-latest | 1433  | SQL Server 2022 (Developer)   |
 
-### Production notes
-
-- Set strong `Jwt__Key`, `ConnectionStrings__DefaultConnection`, and SQL Server password via environment or secrets.
-- Do **not** commit `.env` or `appsettings.Production.json` with real secrets; use CI/CD or a secrets manager.
-
 ---
 
 ## Running locally (without Docker)
